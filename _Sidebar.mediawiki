@@ -1,17 +1,13 @@
-## E-Learning
+E-Learning
 
-- [[E-Learning|My-E-Learning.md]]
+- [[E-Learning|My-E-Learning]]
 
----
-
-## Blueprint Reader
+Blueprint Reader
 
 - [Findings]()
 - [Lernjournal]()
 
----
-
-## Blueprint Highlighter
+Blueprint Highlighter
 
 - [Findings]()
 - [Lernjournal]()
