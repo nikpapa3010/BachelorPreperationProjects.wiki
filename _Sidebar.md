@@ -1,6 +1,6 @@
 ## E-Learning
 
-- [[E-Learning | My-E-Learning.md]]
+- [E-Learning](./My-E-Learning.md)
 
 ---
 
