@@ -6,6 +6,6 @@ You can use them to see my development process, and perhaps find solutions to yo
 
 In the near future i'll try to create a zip file for you to download if you want to use Obsidian instead.
 
-- [Findings](https://gitlab.sae.zuerich/npapadopoulos10/bachelorpreparationprojects/-/wikis/Blueprint%20Highlighting/Findings)
+- [Findings](https://github.com/nikpapa3010/BachelorPreperationProjects/wiki/Findings)
 
-- [Learnjournal](https://gitlab.sae.zuerich/npapadopoulos10/bachelorpreparationprojects/-/wikis/Blueprint%20Highlighting/Lernjournal)
+- [Learnjournal](https://github.com/nikpapa3010/BachelorPreperationProjects/wiki/Lernjournal)
