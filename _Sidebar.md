@@ -4,10 +4,12 @@
 
 ### Blueprint Reader
 
-- [Findings](Blueprint-Node-Reader/Findings)
-- [Lernjournal](Blueprint-Node-Reader/Lernjournal)
+- [Home](Blueprint-Reader-Home)
+- [Findings](Blueprint-Reader-Findings)
+- [Lernjournal](Blueprint-Reader-Lernjournal)
 
 ### Blueprint Highlighter
 
-- [Findings](Blueprint-Highlighting/Findings)
-- [Lernjournal](Blueprint-Highlighting/Lernjournal)
+- [Home](Blueprint-Highlighter-Home)
+- [Findings](Blueprint-Highlighter-Findings)
+- [Lernjournal](Blueprint-Highlighter-Lernjournal)

@@ -8,6 +8,5 @@ You'll also be able to find other information i found and noted during the devel
 ## Content
  
 - [E-Learning](My-E-Learning)
-- [Blueprint Reader](Blueprint-Node-Reader/Home)
-- [Blueprint Highlighter Notes](Blueprint-Highlighting/Home)
- 
+- [Blueprint Reader](Blueprint-Reader-Home)
+- [Blueprint Highlighter Notes](Blueprint-Highlighter-Home)
